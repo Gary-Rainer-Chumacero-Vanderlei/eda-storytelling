@@ -1,0 +1,51 @@
+# =============================================================================
+# .gitignore — eda-storytelling
+# Clínica Vida Plena Ltda. · Projeto de Portfólio
+# =============================================================================
+
+# ─── Dados sintéticos ────────────────────────────────────────────────────────
+# Gerados por gerar_dados.py — qualquer pessoa recria com seed=42
+data/
+
+# ─── Relatórios exportados ───────────────────────────────────────────────────
+# Gerados por gerar_relatorio.py
+exports/
+
+# ─── Imagens do notebook ─────────────────────────────────────────────────────
+# Geradas ao executar eda_storytelling.ipynb
+imagens/
+
+# ─── Ambiente virtual ────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ─── Jupyter ─────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Sistema operacional ─────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ─── IDEs e editores ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
